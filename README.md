@@ -29,5 +29,4 @@ We also use AI to assist with coding. We review and debug every line of AI-assis
 
 ## Contact
 
-Message me in Signal
-Handle: creativedesabdullah.79
+Contact me on Signal: **creativedesabdullah.79**
