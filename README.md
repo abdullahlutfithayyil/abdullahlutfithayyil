@@ -8,10 +8,19 @@ Alongside a friend, I build free and open-source software designed to offer alte
 
 We take a different approach. Our policies are short, clear, and presented in an easy-to-understand card format. We are transparent with our users because they are our highest priority.
 
+## How We Build
+
+Our applications are built with Rust for speed and performance. We design every button, page, and interface state by hand in Figma, using AI only to help automate repetitive page patterns.
+
+We also use AI to assist with coding. We review and debug every line of AI-assisted code before it becomes part of our applications.
+
+
 ## Portfolio
+
 - Website: https://abdullahlutfi.netlify.app/
 
 ## Focus
+
 - UI design
 - frontend development
 - creative interfaces
@@ -19,5 +28,6 @@ We take a different approach. Our policies are short, clear, and presented in an
 - web experimentation
 
 ## Contact
-Message me in Signal Messages
+
+Message me in Signal
 Handle: creativedesabdullah.79
